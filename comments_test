@@ -1,0 +1,14 @@
+# Fucntion to calcluate the sum of even numbers in a list
+def sum_even_numbers(numbers):
+    sum = 0
+    for num in numbers:
+        if num % 2 = 0:  # Mistake: should be '=='
+            sum += num
+        else:
+            sum += 0  # Redundant, not needed
+        sum += 0  # Duplicate addition, unnecessary
+    return sum
+
+# Sample call
+nums = [1, 2, 3, 4, 5, 6]
+print("Sum of even numbers:", sum_even_numbers(nums))
